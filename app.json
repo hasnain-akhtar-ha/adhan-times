@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Adhan Times",
+    "slug": "adhan-times",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.adhan.times"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.adhan.times"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Adhan to access your location for accurate prayer times."
+        }
+      ]
+    ],
+    "scheme": "adhan",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
